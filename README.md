@@ -1,254 +1,593 @@
+<!-- ======================= HEADER ======================= -->
 
-<!-- ==================== SNAKE GAME HEADER ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:174EA6,100:60C5F0&height=190&section=header&text=UM%20E%20HABIBA&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=COMPUTER%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING&descAlignY=68&descSize=14" width="100%"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <strong>Aspiring AI & Machine Learning Engineer</strong>
+  <br/>
+  Exploring Intelligent Systems, Computer Vision & Medical AI
+</p>
 
-<img src="./header.svg" width="100%" alt="Um e Habiba — Aspiring AI & ML Engineer"/>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=800&lines=Aspiring+AI+%26+ML+Engineer;Data+Science+Enthusiast;Python+Developer;AI+Hackathon+Mentor+%26+Judge;Agentic+%26+Generative+AI+Top+Performer"/>
-
-<br>
-
-<a href="https://www.linkedin.com/in/umehabiba786">
-<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/Um_e_Habiba2026">
-<img src="https://img.shields.io/badge/LeetCode-F97316?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/umehabiba2026">
-<img src="https://img.shields.io/badge/Kaggle-0891B2?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="mailto:habibaume2007@gmail.com">
-<img src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=habibaume2007-creator&label=Profile+Visitors&color=8B5CF6&style=flat-square"/>
-
-<br><br>
-
-<i>Every challenge is another level to unlock.</i>
-
-</div>
+<p align="center">
+  <a href="https://github.com/habibaume2007-creator">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/umehabiba786">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Um_e_Habiba2026">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="https://www.kaggle.com/umehabiba2026">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-<!-- ==================== DEVELOPER IDENTITY ==================== -->
+<!-- ======================= WHO AM I ======================= -->
 
-## 💻 Behind the Username
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=whoami&fontSize=19&fontColor=FFFFFF&fontAlign=10&fontAlignY=55" width="100%"/>
+</p>
 
-<div align="center">
+I am **Um e Habiba**, a Computer Science undergraduate from Pakistan, passionate about Artificial Intelligence, Machine Learning and intelligent systems.
 
-<img src="./whoami.svg" width="100%" alt="Um e Habiba — Developer Introduction"/>
+My interests lie in understanding how machine learning models learn, developing efficient deep learning architectures, and applying computer vision to real-world problems.
 
-<br><br>
+I am particularly interested in **Medical AI**, where deep learning can contribute to medical image classification, disease detection and 3D image segmentation.
 
-<img src="https://img.shields.io/badge/Status-Always_Curious-EC4899?style=flat-square"/>
-<img src="https://img.shields.io/badge/Version-Constantly_Evolving-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mindset-Consistency_Over_Perfection-14B8A6?style=flat-square"/>
+I enjoy independent research, hands-on experimentation, collaborative development and exploring emerging technologies. My long-term goal is to develop the technical expertise required to contribute to meaningful AI research and practical intelligent applications.
 
-</div>
-
----
-
-<!-- ==================== ACHIEVEMENT VAULT ==================== -->
-
-## 🏆 Achievement Vault
-
-<div align="center">
-
-<img src="./achievements.svg" width="100%" alt="My Achievements, Certifications and Hackathon Experiences"/>
-
-<br><br>
-
-### 🔐 Credential Inventory
-
-<a href="https://aspirepk.org/hub/certificate/74d95ee1-2aad-4a62-8b38-014d213f559b/">
-<img src="https://img.shields.io/badge/ACH__01-Mentor_%26_Judge-F97316?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-</a>
-
-<a href="https://aspirepk.org/hub/certificate/a48cc9d0-8d8b-4784-957e-336011b4ac4d/">
-<img src="https://img.shields.io/badge/ACH__02-Top_Performer-EC4899?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-</a>
-
-<br><br>
-
-<i>Achievements are checkpoints, not the destination.</i>
-
-</div>
+**Currently exploring:**
+- Deep Learning and Neural Network Architectures
+- Computer Vision and Medical Image Analysis
+- Machine Learning Research
+- Generative AI and Large Language Models
+- Efficient and Explainable AI Systems
 
 ---
 
-<!-- ==================== TECHNICAL TOOLKIT ==================== -->
+<!-- ======================= EDUCATION ======================= -->
 
-## ⚡ Developer Toolkit
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=education&fontSize=19&fontColor=FFFFFF&fontAlign=10&fontAlignY=55" width="100%"/>
+</p>
 
-<div align="center">
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
+<tr>
+<td width="65%" valign="middle">
 
-<img src="https://img.shields.io/badge/INVENTORY-TECH_STACK-8B5CF6?style=for-the-badge&logo=stackshare&logoColor=white"/>
+### Bachelor of Science in Computer Science
 
-<br><br>
+**Thal University Bhakkar, Pakistan**
 
-### Programming Languages
+2025 – 2029
 
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark"/>
+Currently pursuing my undergraduate degree with an academic focus on programming, algorithms, artificial intelligence and computer science fundamentals.
 
-### Data Science & Machine Learning
+</td>
+<td width="35%" align="center" valign="middle">
 
-<img src="https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F97316?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<h2>3rd Semester</h2>
+Current Academic Standing
 
-<br>
+<hr/>
 
-<img src="https://img.shields.io/badge/Matplotlib-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-E11D48?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<h1><font color="#2563EB">3.93</font></h1>
 
-### Development Environment
+**CGPA / 4.00**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Jupyter-EA580C?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Colab-EAB308?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kaggle-0891B2?style=for-the-badge&logo=kaggle&logoColor=white"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ==================== GITHUB JOURNEY ==================== -->
+<!-- ======================= TECHNICAL SKILLS ======================= -->
 
-## 📊 Developer Dashboard
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=technical%20skills&fontSize=19&fontColor=FFFFFF&fontAlign=10&fontAlignY=55" width="100%"/>
+</p>
 
-<div align="center">
+### Programming & Development
 
-<img src="https://img.shields.io/badge/PLAYER__01-GITHUB_STATS-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,jupyter&theme=light"/>
+</p>
 
-<br><br>
+### Machine Learning & Deep Learning
 
-<img src="https://img.shields.io/github/followers/habibaume2007-creator?style=flat-square&logo=github&label=Followers&color=8B5CF6"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Torchvision-EE4C2C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MONAI-2563EB?style=flat-square"/>
+</p>
 
-<br><br>
+### Data Science & Visualization
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=habibaume2007-creator&theme=radical" alt="GitHub Profile Summary"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+</p>
 
-<br>
+### Development Platforms
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=habibaume2007-creator&theme=radical" alt="GitHub Statistics"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=habibaume2007-creator&theme=radical" alt="Programming Languages"/>
-
-<br><br>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=habibaume2007-creator&theme=radical&border_radius=12" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
-
-## 📈 Consistency in Code
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=habibaume2007-creator&bg_color=0D1117&color=C084FC&line=EC4899&point=FBBF24&area=true&area_color=8B5CF6&hide_border=true&radius=12" alt="GitHub Contribution Activity"/>
-
-<br>
-
-### Contribution Heatmap
-
-<img width="100%" src="https://ghchart.rshah.org/8B5CF6/habibaume2007-creator" alt="GitHub Contribution Heatmap"/>
-
-<br><br>
-
-<i>Small contributions. Meaningful progress.</i>
-
-</div>
-
----
-
-<!-- ==================== LEETCODE STATISTICS ==================== -->
-
-## 🧩 Thinking in Algorithms
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ARENA-LEETCODE-F97316?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-<br><br>
-
-<a href="https://leetcode.com/u/Um_e_Habiba2026">
-
-<img width="80%" src="https://leetcard.jacoblin.cool/Um_e_Habiba2026?theme=dark&font=Fira%20Code" alt="LeetCode Statistics"/>
-
-</a>
-
-<br><br>
-
-<i>One problem at a time. One better solution at a time.</i>
-
-</div>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<th width="25%">Technical Area</th>
+<th>Concepts & Technologies</th>
+</tr>
+<tr>
+<td><b>Programming</b></td>
+<td>Python, C++</td>
+</tr>
+<tr>
+<td><b>Machine Learning</b></td>
+<td>Regression, Classification, Supervised Learning, Feature Scaling, Model Evaluation</td>
+</tr>
+<tr>
+<td><b>Deep Learning</b></td>
+<td>CNNs, Transfer Learning, PyTorch, 3D U-Net</td>
+</tr>
+<tr>
+<td><b>Computer Vision</b></td>
+<td>Image Classification, Medical Image Analysis, Image Segmentation</td>
+</tr>
+<tr>
+<td><b>Generative AI</b></td>
+<td>Prompt Engineering, LLMs, RAG Fundamentals, AI Agents</td>
+</tr>
+<tr>
+<td><b>Computer Science</b></td>
+<td>Data Structures, Algorithms, Logical Thinking, Problem Solving</td>
+</tr>
+</table>
 
 ---
 
-<!-- ==================== RESEARCH INTERESTS ==================== -->
+<!-- ======================= PROGRESS ======================= -->
 
-## 🔬 Beyond the Code
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=progress%20%26%20milestones&fontSize=19&fontColor=FFFFFF&fontAlign=10&fontAlignY=55" width="100%"/>
+</p>
 
-<div align="center">
+I believe technical growth comes from developing strong fundamentals, applying concepts through projects and consistently improving problem-solving abilities.
 
-<img src="https://img.shields.io/badge/Data_Science-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-F97316?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative_AI-EC4899?style=for-the-badge"/>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<th width="23%">Area</th>
+<th>Progress & Learning</th>
+<th width="18%">Status</th>
+</tr>
+<tr>
+<td><b>Academics</b></td>
+<td>BS Computer Science, 3rd Semester, CGPA 3.93/4.00.</td>
+<td>Ongoing</td>
+</tr>
+<tr>
+<td><b>Python</b></td>
+<td>Programming fundamentals, functions, collections and object-oriented programming.</td>
+<td>Developing</td>
+</tr>
+<tr>
+<td><b>C++</b></td>
+<td>Foundational programming experience and logical problem solving.</td>
+<td>Learning</td>
+</tr>
+<tr>
+<td><b>Data Structures & Algorithms</b></td>
+<td>Arrays, strings, hash maps, frequency counting, two pointers, prefix sums and searching.</td>
+<td>Ongoing</td>
+</tr>
+<tr>
+<td><b>Machine Learning</b></td>
+<td>Regression, classification, gradient descent, feature scaling and model evaluation.</td>
+<td>Practicing</td>
+</tr>
+<tr>
+<td><b>Deep Learning</b></td>
+<td>PyTorch, CNN architectures, transfer learning and experimental model comparison.</td>
+<td>Developing</td>
+</tr>
+<tr>
+<td><b>Medical AI</b></td>
+<td>Chest X-ray pneumonia classification and multimodal 3D brain MRI segmentation research.</td>
+<td>Research</td>
+</tr>
+<tr>
+<td><b>Generative AI</b></td>
+<td>Prompt engineering, LLMs, RAG concepts and agentic AI workflows.</td>
+<td>Exploring</td>
+</tr>
+<tr>
+<td><b>Application Development</b></td>
+<td>Developing AI-assisted applications and interactive prototypes.</td>
+<td>Building</td>
+</tr>
+</table>
 
-<br>
+### Certifications, Hackathons & Recognition
 
-<img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Medical_AI-14B8A6?style=for-the-badge"/>
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
 
-<br>
+**Pak Angels Hackathons**
 
-<img src="https://img.shields.io/badge/Large_Language_Models-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Research-7C3AED?style=for-the-badge"/>
+Mentor and Judge; Top Performer in Agentic & Generative AI.
 
-</div>
+[Credential 1](https://aspirepk.org/hub/certificate/74d95ee1-2aad-4a62-8b38-014d213f559b/) · [Credential 2](https://aspirepk.org/hub/certificate/a48cc9d0-8d8b-4784-957e-336011b4ac4d/)
+
+</td>
+<td width="50%" valign="top">
+
+**Google AI Professional Certificate**
+
+Professional learning in Artificial Intelligence through Google's certification program.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**CALICO Fall 2026**
+
+Qualified with Team Runtime Rebels.
+
+</td>
+<td width="50%" valign="top">
+
+**LabLab.AI Hackathons**
+
+Collaborative participation with Team Intell Nova and Team Neural Navigators.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**AMD Developer Hackathon ACT II**
+
+Project submission and practical development experience.
+
+</td>
+<td width="50%" valign="top">
+
+**Technical Instruction**
+
+Instructor — Writing Effective Prompts for Structured Outputs.
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ==================== GAME STYLE FOOTER ==================== -->
+<!-- ======================= INDEPENDENT RESEARCH ======================= -->
 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=48&section=header&text=INDEPENDENT%20RESEARCH&fontSize=16&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+</p>
 
-## 🎮 The Game Continues...
+My research interests primarily focus on Machine Learning, Deep Learning, Computer Vision and Medical AI. I am particularly interested in developing efficient neural network architectures and investigating their applications in medical image analysis.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Game+Not+Over...;Next+Level+Loading...;Stay+Curious.+Keep+Building."/>
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
 
-<br>
+### 01. Chest X-Ray Pneumonia Classification
 
-<img src="https://img.shields.io/badge/PLAYER__01-ONLINE-14B8A6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Independent%20Research-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Medical%20AI-0F766E?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/NEXT_LEVEL-LOADING-8B5CF6?style=for-the-badge"/>
+**Research Focus**
 
-<br><br>
+Comparative evaluation of deep learning architectures for binary classification of chest X-ray images into NORMAL and PNEUMONIA categories.
 
-**Understanding before implementation.**  
-**Consistency before perfection.**
+**Architectures**
 
-<br>
+- ResNet50 — Transfer Learning
+- PneumoNet-Lite — Custom CNN
 
-<i>A journey measured not just in commits, but in understanding.</i>
+**Technologies**
 
-<br><br>
+`Python` `PyTorch` `Torchvision` `CNN` `Transfer Learning`
 
-</div>
+**Reported Experimental Results**
 
-<!-- ==================== END OF PROFILE ==================== -->
+| Metric | ResNet50 | PneumoNet-Lite |
+|---|---:|---:|
+| Accuracy | 79.97% | 88.46% |
+| Precision | 75.73% | 86.98% |
+| Recall | 100% | 95.90% |
+| F1-score | 86.19% | 91.22% |
+| Parameters | ~23.5M | ~1.2M |
+
+**Key Observation**
+
+PneumoNet-Lite achieved higher reported accuracy and F1-score while using substantially fewer parameters than the ResNet50 baseline.
+
+**Resources**
+
+[Code Repository](https://github.com/habibaume2007-creator/chest-xray-pneumonia-detection)
+
+[Dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+
+</td>
+<td width="50%" valign="top">
+
+### 02. NeuroSeg-UQ: Brain Tumour MRI Classification & Segmentation
+
+<img src="https://img.shields.io/badge/Independent%20Research-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-In%20Progress-D97706?style=flat-square"/>
+
+**Research Focus**
+
+Exploring deep learning approaches for brain tumour analysis using multimodal MRI, with an interest in classification, 3D segmentation and uncertainty-aware medical image analysis.
+
+**Dataset**
+
+BraTS 2021 Brain Tumour Segmentation Dataset.
+
+**MRI Modalities**
+
+- T1
+- T1ce
+- T2
+- FLAIR
+
+**Current Implementation**
+
+- Multimodal MRI preprocessing.
+- MONAI-based 3D U-Net baseline.
+- 3D patch-based training and inference.
+- Sliding-window prediction.
+- Segmentation mask generation.
+- Preliminary Dice-based evaluation.
+
+**Technologies**
+
+`Python` `PyTorch` `MONAI` `NumPy` `Matplotlib` `3D U-Net`
+
+**Research Direction**
+
+The broader research track includes MRI-based tumour classification and segmentation. The current documented implementation focuses on 3D segmentation.
+
+**Future Research**
+
+- Classification and segmentation integration.
+- Monte Carlo Dropout.
+- Predictive uncertainty estimation.
+- Uncertainty map visualization.
+- Error-versus-uncertainty analysis.
+- Comprehensive evaluation and validation.
+
+**Resources**
+
+[BraTS 2021 Dataset](https://www.kaggle.com/datasets/dschettler8845/brats-2021-task1)
+
+[Kaggle Profile](https://www.kaggle.com/umehabiba2026)
+
+</td>
+</tr>
+</table>
+
+### Broader Research Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Medical%20AI-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Brain%20MRI%20Analysis-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Explainable%20AI-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Uncertainty%20Quantification-2563EB?style=flat-square"/>
+</p>
+
+---
+
+<!-- ======================= PROJECTS ======================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=projects%20%26%20repositories&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+</p>
+
+A selection of my research, hackathon, academic and application-development projects.
+
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
+
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ AegisGuard
+
+[**Code**](https://github.com/habibaume2007-creator/AegisGuard) · [**Demo**](https://aegisguard-ai.streamlit.app/)
+
+AI-assisted application security prototype designed to detect vulnerabilities, generate proposed remediations, verify fixes and retain human approval.
+
+Combines static analysis, multi-agent orchestration, RAG-based security guidance and automated testing.
+
+`Python` `Streamlit` `LangGraph` `Gemini` `NetworkX` `Pytest`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 FasalDost AI
+
+[**Code**](https://github.com/habibaume2007-creator/Fasal_Dost_AI)
+
+An AI-powered agricultural assistant designed for Pakistani farmers.
+
+Supports image-based crop diagnosis, multilingual farming guidance in English, Urdu, Punjabi and Saraiki, and smart crop-care scheduling.
+
+**Role:** Team Lead & Developer.
+
+`Python` `Streamlit` `Gemini Vision AI` `Pillow`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI Opportunity Navigator
+
+[**Code**](https://github.com/habibaume2007-creator/ai-opportunity-navigator)
+
+A collaborative hackathon project developed with Team Neural Navigators, exploring AI-assisted opportunity discovery and intelligent guidance.
+
+`TypeScript` `Vite` `AI` `Hackathon`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Student Marks Prediction
+
+[**Code**](https://github.com/habibaume2007-creator/Student_Marks_Prediction) · [**Demo**](https://studentmarksprediction-o7swckuumsdmqokjxohpff.streamlit.app/)
+
+A machine learning application that predicts students' final marks using study hours, attendance and previous scores.
+
+Implements Linear Regression with data preprocessing, model evaluation and an interactive Streamlit interface.
+
+`Python` `Scikit-learn` `Pandas` `NumPy` `Streamlit`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 ResearchGap
+
+[**Code**](https://github.com/OSAMAGHAFFARTKOJL/ResearchGap)
+
+A collaborative LabLab.AI project developed with Team Intell Nova, exploring AI-assisted research support and research-gap discovery.
+
+`Research AI` `LLMs` `Hackathon` `Collaboration`
+
+</td>
+<td width="50%" valign="top">
+
+### 🫁 Chest X-Ray Pneumonia Detection
+
+[**Code**](https://github.com/habibaume2007-creator/chest-xray-pneumonia-detection) · [**Dataset**](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+
+An independent medical computer-vision project comparing ResNet50 transfer learning with PneumoNet-Lite for pneumonia classification.
+
+Includes model comparison and experimental evaluation.
+
+`PyTorch` `ResNet50` `CNN` `Medical AI`
+
+</td>
+</tr>
+
+</table>
+
+---
+
+<!-- ======================= LEETCODE ======================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=leetcode%20%7C%20problem%20solving&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+</p>
+
+I use LeetCode to strengthen my algorithmic thinking, improve problem-solving abilities and develop a deeper understanding of data structures and algorithms.
+
+<p align="center">
+  <a href="https://leetcode.com/u/Um_e_Habiba2026/">
+    <img src="https://img.shields.io/badge/Visit%20My%20LeetCode%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+</p>
+
+### LeetCode Statistics & 52-Week Activity Heatmap
+
+<p align="center">
+  <a href="https://leetcode.com/u/Um_e_Habiba2026/">
+    <img src="https://leetcard.jacoblin.cool/Um_e_Habiba2026?theme=light&font=Inter&ext=heatmap" width="100%" alt="LeetCode statistics and 52-week green submission heatmap"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>One combined live statistics card and daily submission calendar. Green intensity represents coding activity.</sub>
+</p>
+
+### Topics Practiced
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Arrays-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Strings-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Hash%20Maps-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Two%20Pointers-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Prefix%20Sums-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Searching-2563EB?style=flat-square"/>
+</p>
+
+---
+
+<!-- ======================= GITHUB STATS ======================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=github%20%7C%20development%20overview&fontSize=17&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+</p>
+
+### GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=habibaume2007-creator&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=ffffff&title_color=2563EB&icon_color=2563EB&text_color=334155" width="75%" alt="GitHub Statistics"/>
+</p>
+
+### Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibaume2007-creator&layout=compact&hide_border=true&langs_count=7&bg_color=ffffff&title_color=2563EB&text_color=334155" width="65%" alt="Most Used Languages"/>
+</p>
+
+---
+
+<!-- ======================= CONNECT ======================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:67C5E8&height=43&section=header&text=connect%20with%20me&fontSize=19&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%"/>
+</p>
+
+I am interested in connecting with developers, researchers, students and technology enthusiasts working in Artificial Intelligence, Machine Learning, Computer Vision and emerging technologies.
+
+<p align="center">
+  <a href="https://github.com/habibaume2007-creator">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/umehabiba786">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.kaggle.com/umehabiba2026">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Um_e_Habiba2026">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>Learning with intent. Researching with curiosity. Building with purpose.</strong>
+</p>
+
+<!-- ======================= FOOTER ======================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174EA6,100:60C5F0&height=125&section=footer&text=Thank%20You%20for%20Visiting&fontSize=21&fontColor=FFFFFF&fontAlignY=65" width="100%"/>
+</p>
